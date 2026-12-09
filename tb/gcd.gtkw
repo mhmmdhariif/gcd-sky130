@@ -1,0 +1,30 @@
+[*]
+[*] GTKWave Analyzer v3.3.126 (w)1999-2026 BSI
+[*] Wed Dec  9 19:53:31 2026
+[*]
+[dumpfile] "/mnt/c/tubes/gcd-sky130/tb/tb_gcd_core.vcd"
+[dumpfile_mtime] "Wed Dec  9 19:22:23 2026"
+[dumpfile_size] 2631366
+[savefile] "/mnt/c/tubes/gcd-sky130/tb/gcd.gtkw"
+[timestart] 0
+[size] 1920 1033
+[pos] -27 -24
+*-19.096992 1026000 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1 -1
+[treeopen] tb_gcd_core.
+[sst_width] 297
+[signals_width] 204
+[sst_expanded] 1
+[sst_vpaned_height] 308
+@24
+tb_gcd_core.dut.clk
+@28
+tb_gcd_core.dut.done
+@24
+tb_gcd_core.dut.k[4:0]
+tb_gcd_core.dut.result[15:0]
+tb_gcd_core.dut.start
+tb_gcd_core.dut.state[2:0]
+tb_gcd_core.dut.x[15:0]
+tb_gcd_core.dut.y[15:0]
+[pattern_trace] 1
+[pattern_trace] 0
